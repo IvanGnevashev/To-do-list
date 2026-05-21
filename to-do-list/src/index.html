@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To Do List</title>
+    <link rel="stylesheet" href="./styles/index.css"/>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;600;700&display=swap" rel="stylesheet">
+    <script src="./script.js" type="module"></script>
+</head>
+<body>
+    <div class="card">
+        <div class="header">
+            <h1 class="title">My checklist</h1>
+            <span class="date">05/19/2026</span>
+        </div>
+        <ul class="task-list">
+            <li class="task-item">
+                <input type="checkbox" class="custom-checkbox">
+                <span class="task-text">Write down one small thing</span>
+                <span class="delete-icon">×</span>
+            </li>
+            <li class="task-item">
+                <input type="checkbox" class="custom-checkbox">
+                <span class="task-text">Cross something off just because</span>
+                <span class="delete-icon">×</span>
+            </li>
+        </ul>
+        <div class="divider"></div>
+        <div class="footer">
+            <input type="text" class="add-input" placeholder="a tiny thing to remember">
+            <button class="add-btn">+</button>
+        </div>
+    </div>
+</body>
+</html>
